@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Git Project</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card{
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            text-align: center;
+            width: 350px;
+        }
+
+        h1{
+            color: #333;
+        }
+
+        p{
+            color: #666;
+        }
+
+        button{
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover{
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Welcome!</h1>
+    <p>This webpage is created for practicing Git and GitHub.</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <h3 id="msg"></h3>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "🎉 Congratulations! Your HTML page is working.";
+}
+</script>
+
+</body>
+</html>
